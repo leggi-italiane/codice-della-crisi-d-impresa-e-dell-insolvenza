@@ -1,1 +1,1 @@
-## Sezione V Voto nel concordato preventivo
+## Sezione VI Omologazione del concordato preventivo

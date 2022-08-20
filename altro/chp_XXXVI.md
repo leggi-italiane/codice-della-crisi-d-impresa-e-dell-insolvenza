@@ -1,1 +1,1 @@
-## Capo IV Esercizio dell'impresa e liquidazione dell'attivo Sezione I Disposizioni generali
+## Sezione II Vendita dei beni

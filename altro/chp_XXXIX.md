@@ -1,1 +1,1 @@
-## Capo VI Cessazione della procedura di liquidazione giudiziale
+## Capo VII Concordato nella liquidazione giudiziale

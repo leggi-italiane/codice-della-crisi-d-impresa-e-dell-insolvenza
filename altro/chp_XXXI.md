@@ -1,1 +1,1 @@
-## Sezione III Effetti dell'apertura della liquidazione giudiziale per i creditori
+## Sezione IV Effetti della liquidazione giudiziale sugli atti pregiudizievoli ai creditori

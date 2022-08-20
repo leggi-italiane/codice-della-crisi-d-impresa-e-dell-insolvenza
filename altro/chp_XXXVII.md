@@ -1,1 +1,1 @@
-## Sezione II Vendita dei beni
+## Capo V Ripartizione dell'attivo

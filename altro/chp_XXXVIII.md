@@ -1,1 +1,1 @@
-## Capo V Ripartizione dell'attivo
+## Capo VI Cessazione della procedura di liquidazione giudiziale

@@ -1,1 +1,1 @@
-## Capo II Custodia e amministrazione dei beni compresi nella liquidazione giudiziale
+## Capo III Accertamento del passivo e dei diritti dei terzi sui beni compresi nella liquidazione giudiziale

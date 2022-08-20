@@ -1,1 +1,1 @@
-## Sezione II Effetti dell'apertura della liquidazione giudiziale per il debitore
+## Sezione III Effetti dell'apertura della liquidazione giudiziale per i creditori

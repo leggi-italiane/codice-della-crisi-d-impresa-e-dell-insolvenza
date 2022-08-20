@@ -1,1 +1,1 @@
-## Sezione V Effetti della liquidazione giudiziale sui rapporti giuridici pendenti
+## Capo II Custodia e amministrazione dei beni compresi nella liquidazione giudiziale

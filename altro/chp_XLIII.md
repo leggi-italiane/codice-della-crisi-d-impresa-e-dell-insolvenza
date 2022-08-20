@@ -1,1 +1,1 @@
-## Capo X Esdebitazione Sezione I Condizioni e procedimento della esdebitazione nella liquidazione giudiziale e nella liquidazione controllata
+## Sezione II Disposizioni in materia di esdebitazione del soggetto sovraindebitato

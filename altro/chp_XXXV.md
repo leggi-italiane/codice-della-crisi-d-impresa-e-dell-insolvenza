@@ -1,1 +1,1 @@
-## Capo III Accertamento del passivo e dei diritti dei terzi sui beni compresi nella liquidazione giudiziale
+## Capo IV Esercizio dell'impresa e liquidazione dell'attivo Sezione I Disposizioni generali

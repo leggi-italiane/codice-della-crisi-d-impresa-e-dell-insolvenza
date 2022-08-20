@@ -1,1 +1,1 @@
-## Sezione II Organi e amministrazione
+## Sezione III Effetti della presentazione della domanda di concordato preventivo

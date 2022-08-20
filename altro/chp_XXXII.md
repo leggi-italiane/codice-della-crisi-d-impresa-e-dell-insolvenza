@@ -1,1 +1,1 @@
-## Sezione IV Effetti della liquidazione giudiziale sugli atti pregiudizievoli ai creditori
+## Sezione V Effetti della liquidazione giudiziale sui rapporti giuridici pendenti
