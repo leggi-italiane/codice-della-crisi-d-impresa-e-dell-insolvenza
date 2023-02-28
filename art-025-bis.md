@@ -1,4 +1,4 @@
-## Art. 25-bis. · (Misure premiali).
+## Art. 25-bis. · (Misure premiali)
 
 1. Dall'accettazione dell'incarico da parte dell'esperto e sino alla conclusione delle trattative con una delle soluzioni previste dall'articolo 23, commi 1 e 2, lettera b), gli interessi che maturano sui debiti tributari dell'imprenditore sono ridotti alla misura legale.
 

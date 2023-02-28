@@ -34,7 +34,7 @@
 - [Art. 23. · (Conclusione delle trattative).](art-023.md)
 - [Art. 24. · (Conservazione degli effetti).](art-024.md)
 - [Art. 25. · (Conduzione delle trattative in caso di gruppo di imprese).](art-025.md)
-- [Art. 25-bis. · (Misure premiali).](art-025-bis.md)
+- [Art. 25-bis. · (Misure premiali)](art-025-bis.md)
 - [Art. 25-ter. · (Compenso dell'esperto).](art-025-ter.md)
 - [Art. 25-quater. · (Imprese sotto soglia).](art-025-quater.md)
 - [Art. 25-quinquies. · (Limiti di accesso alla composizione negoziata).](art-025-quinquies.md)
